@@ -105,3 +105,6 @@ Berdasarkan format data json yang ada, kita perlu untuk mengkonversi sehingga me
 4.Jika terdapat region yang sama dalam C maka jumlahkan 
   unit.
 Algoritma diatas dikonversi dalam PHP:
+![](https://user-images.githubusercontent.com/43957563/80866756-a9468c00-8cba-11ea-9d52-d062911246e4.PNG)
+
+Hasilnya akan seperti gambar dibawah ini:

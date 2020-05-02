@@ -16,3 +16,4 @@ Codeigniter merupakan perangkat lunak dengan sumber daya terbuka (open source) y
    visin-gcharts.
 3. Pastikan Xampp sudah berjalan dan akses melalui browser 
    ke alamat localhost/visin-gcharts.
+![](https://user-images.githubusercontent.com/43957563/80864016-0b4ac580-8caa-11ea-8f1f-9e5afef41779.PNG)

@@ -37,3 +37,4 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 
 4. Membuat file views bernama visin.php
 
+![](https://user-images.githubusercontent.com/43957563/80864538-882b6e80-8cad-11ea-81d3-569222dbdee9.PNG)

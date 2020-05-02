@@ -76,3 +76,6 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 1. Update file application/controllers/Visin.php menjadi 
    seperti berikut ini:
 ![](https://user-images.githubusercontent.com/43957563/80865896-46eb8c80-8cb6-11ea-8c4d-e4f218f2599a.PNG)
+
+2. Untuk sementara kode $this->load->view('visin'); dinonaktifkan terlebih dahulu untuk memeriksa apakah file json sudah berhasil dibaca. Pembacaan file json tersebut menggunakan fungsi file_get_contens(). Buka browser utuk memastikan file berhasil terbaca.
+

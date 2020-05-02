@@ -87,3 +87,9 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 ![](https://user-images.githubusercontent.com/43957563/80866305-14429380-8cb8-11ea-9c79-45369ca0f73e.png)
 
 2. Update file visin.php menjadi seperti kode berikut:
+
+
+**Format Tabulasi**
+Central	n
+West	n
+East	n

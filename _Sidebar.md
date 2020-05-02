@@ -116,3 +116,6 @@ Hasilnya akan seperti gambar dibawah ini:
    memvisualkan data menggunakan Google Charts. Pertama, 
    pastikan kode pada file controllers/Visin.php adalah 
    seperti berikut:
+![](https://user-images.githubusercontent.com/43957563/80867020-20305480-8cbc-11ea-84d0-53dfafb5472d.PNG)
+
+2.Selanjutnya update kode Javascript yang ada pada file view/visin.php menjadi seperti berikut ini:

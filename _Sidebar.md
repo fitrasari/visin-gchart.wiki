@@ -48,3 +48,7 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 ![](https://user-images.githubusercontent.com/43957563/80865069-0d645280-8cb1-11ea-9062-3e55efd819f0.PNG)
 
 7. Kemudian buka localhost/visin-gcharts hasilnya akan seperti dibawah ini: 
+
+![](https://user-images.githubusercontent.com/43957563/80865164-a8f5c300-8cb1-11ea-8678-ee175d92b685.PNG)
+
+*Instalasi Google Charts*

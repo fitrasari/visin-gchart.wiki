@@ -67,3 +67,11 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
    dibawah ini:
 
 ![](https://user-images.githubusercontent.com/43957563/80865640-f32c7380-8cb4-11ea-8616-93433eca25b9.PNG)
+
+**Menyiapkan Data dalam File JSON**
+
+1. Mengunduh data json dari repository github
+
+   *Membaca File JSON*
+1. Update file application/controllers/Visin.php menjadi 
+   seperti berikut ini:

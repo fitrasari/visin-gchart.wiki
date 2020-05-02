@@ -79,3 +79,4 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 
 2. Untuk sementara kode $this->load->view('visin'); dinonaktifkan terlebih dahulu untuk memeriksa apakah file json sudah berhasil dibaca. Pembacaan file json tersebut menggunakan fungsi file_get_contens(). Buka browser utuk memastikan file berhasil terbaca.
 
+![](https://user-images.githubusercontent.com/43957563/80866143-6a630700-8cb7-11ea-973f-4f068cef3bc1.PNG)

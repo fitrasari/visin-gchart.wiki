@@ -41,3 +41,6 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 
 5. Setelah itu membuat controller bernama Visin.php (untuk nama file controller awali dengan huruf Kapital)
 
+![](https://user-images.githubusercontent.com/43957563/80864913-199be000-8cb0-11ea-8ceb-956202615a08.PNG)
+
+6. Update file application/config/routes.php dengan mengganti default_controller menjadi seperti gambar dibawah ini

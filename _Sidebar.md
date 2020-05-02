@@ -93,3 +93,15 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 Central	n
 West	n
 East	n
+
+**Algoritma Konversi**
+
+Berdasarkan format data json yang ada, kita perlu untuk mengkonversi sehingga menjadi tabulasi yang diharapkan. Ikuti algoritma berikut untuk membuatnya:
+
+1.Buatlah variabel array C.
+2.Lakukan perulangan untuk setiap data.
+3.Jika belum terdapat region yang sama didalam C simpan 
+  variabel region dan unit.
+4.Jika terdapat region yang sama dalam C maka jumlahkan 
+  unit.
+Algoritma diatas dikonversi dalam PHP:

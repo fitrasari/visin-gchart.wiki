@@ -60,6 +60,8 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
    librari sudah berhasil diintegrasikan kedalam 
    Codeigniter.
 
+![](https://user-images.githubusercontent.com/43957563/80865435-b318c100-8cb3-11ea-81bb-1cb19b4f0da3.PNG)
+
 
 3. Buka localhost/visin-gcharts dan hasilnya akan seperti 
    dibawah ini

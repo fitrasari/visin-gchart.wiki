@@ -119,3 +119,6 @@ Hasilnya akan seperti gambar dibawah ini:
 ![](https://user-images.githubusercontent.com/43957563/80867020-20305480-8cbc-11ea-84d0-53dfafb5472d.PNG)
 
 2.Selanjutnya update kode Javascript yang ada pada file view/visin.php menjadi seperti berikut ini:
+
+![](https://user-images.githubusercontent.com/43957563/80867656-89fe2d80-8cbf-11ea-94e6-7565b39684de.png)
+

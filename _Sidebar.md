@@ -34,3 +34,5 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
    berfungsi seperti base_url().
 
 ![](https://user-images.githubusercontent.com/43957563/80864321-1b63a480-8cac-11ea-8086-6a65b011ce4a.PNG)
+
+4. Membuat file views bernama visin.php

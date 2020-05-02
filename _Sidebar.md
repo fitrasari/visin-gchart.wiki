@@ -75,3 +75,4 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
    *Membaca File JSON*
 1. Update file application/controllers/Visin.php menjadi 
    seperti berikut ini:
+![](https://user-images.githubusercontent.com/43957563/80865896-46eb8c80-8cb6-11ea-8c4d-e4f218f2599a.PNG)

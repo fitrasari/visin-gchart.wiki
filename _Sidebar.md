@@ -108,3 +108,11 @@ Algoritma diatas dikonversi dalam PHP:
 ![](https://user-images.githubusercontent.com/43957563/80866756-a9468c00-8cba-11ea-9d52-d062911246e4.PNG)
 
 Hasilnya akan seperti gambar dibawah ini:
+
+![](https://user-images.githubusercontent.com/43957563/80866838-2b36b500-8cbb-11ea-900b-898799ad4e84.PNG)
+
+**Visualisasi**
+1. Jika format data sudah sesuai maka selanjutnya adalah 
+   memvisualkan data menggunakan Google Charts. Pertama, 
+   pastikan kode pada file controllers/Visin.php adalah 
+   seperti berikut:

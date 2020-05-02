@@ -64,4 +64,6 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 
 
 3. Buka localhost/visin-gcharts dan hasilnya akan seperti 
-   dibawah ini
+   dibawah ini:
+
+![](https://user-images.githubusercontent.com/43957563/80865640-f32c7380-8cb4-11ea-8616-93433eca25b9.PNG)

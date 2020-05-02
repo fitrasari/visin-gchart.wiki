@@ -126,3 +126,4 @@ Hasilnya akan seperti gambar dibawah ini:
 
 Maka Tampilannya seperti:
 
+![](https://user-images.githubusercontent.com/43957563/80867889-f0378000-8cc0-11ea-8b74-a0a6140b345b.png)

@@ -123,3 +123,5 @@ Hasilnya akan seperti gambar dibawah ini:
 ![](https://user-images.githubusercontent.com/43957563/80867656-89fe2d80-8cbf-11ea-94e6-7565b39684de.png)
 
 ![](https://user-images.githubusercontent.com/43957563/80867665-93879580-8cbf-11ea-91ce-0b297c3158d8.png)
+
+Maka Tampilannya seperti:

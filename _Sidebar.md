@@ -52,3 +52,14 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 ![](https://user-images.githubusercontent.com/43957563/80865164-a8f5c300-8cb1-11ea-8678-ee175d92b685.PNG)
 
 *Instalasi Google Charts*
+1. Import librari Javascript google charts pada elemen 
+   head di file views visin.php
+
+
+2. Buat sample grafik berikut ini untuk memeriksa apakah 
+   librari sudah berhasil diintegrasikan kedalam 
+   Codeigniter.
+
+
+3. Buka localhost/visin-gcharts dan hasilnya akan seperti 
+   dibawah ini

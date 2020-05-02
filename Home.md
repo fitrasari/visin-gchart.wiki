@@ -1,1 +1,1 @@
-Welcome to the visin-gchart wiki!
+Google Charts Visualisasi

@@ -43,4 +43,8 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 
 ![](https://user-images.githubusercontent.com/43957563/80864913-199be000-8cb0-11ea-8ceb-956202615a08.PNG)
 
-6. Update file application/config/routes.php dengan mengganti default_controller menjadi seperti gambar dibawah ini
+6. Update file application/config/routes.php dengan mengganti default_controller menjadi seperti gambar dibawah ini:
+
+![](https://user-images.githubusercontent.com/43957563/80865069-0d645280-8cb1-11ea-9062-3e55efd819f0.PNG)
+
+7. Kemudian buka localhost/visin-gcharts hasilnya akan seperti dibawah ini: 

@@ -54,7 +54,7 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 *Instalasi Google Charts*
 1. Import librari Javascript google charts pada elemen 
    head di file views visin.php
-
+![](https://user-images.githubusercontent.com/43957563/80865535-54a01280-8cb4-11ea-9e02-66b10f47af78.PNG)
 
 2. Buat sample grafik berikut ini untuk memeriksa apakah 
    librari sudah berhasil diintegrasikan kedalam 
